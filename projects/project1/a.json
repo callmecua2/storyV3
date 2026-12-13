@@ -1,0 +1,121 @@
+{
+  "version": "storyV3-skia",
+  "meta": {
+    "title": "Kenapa Judi Online Sangat Sulit Diberantas di Indonesia",
+    "resolution": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "audio": "audio/audio.mp3",
+    "transcript": "audio/transcript.srt",
+    "duration": 15.02
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.8,
+      "on_screen_text": "Judol Tetap Hidup",
+      "motion": "zoom_in",
+      "transition": "fade",
+      "colors": {
+        "background": "#0F172A",
+        "accent": "#F59E0B",
+        "text": "#F8FAFC",
+        "secondary": "#94A3B8",
+        "surface": "#1E293B"
+      },
+      "characters": [
+        {
+          "id": "narrator",
+          "x": 320,
+          "y": 1380,
+          "facing": "right",
+          "pose": "explaining",
+          "expression": "talking"
+        }
+      ],
+      "visual": {
+        "preset": "cards",
+        "data": {
+          "cards": [
+            {
+              "label": "Fakta",
+              "title": "Judol Ilegal, Tapi Tetap Merajalela",
+              "value": "IRONI BESAR",
+              "subtitle": "Pemerintah bilang 'tidak ada ampun' \u2014 namun situs judol tetap berseliweran di HP kita setiap hari.",
+              "highlight": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "start": 7.8,
+      "end": 15.02,
+      "on_screen_text": "Respons Pemerintah",
+      "motion": "pan_right",
+      "transition": "slide",
+      "colors": {
+        "background": "#0F172A",
+        "accent": "#F59E0B",
+        "text": "#F8FAFC",
+        "secondary": "#94A3B8",
+        "surface": "#1E293B"
+      },
+      "characters": [
+        {
+          "id": "narrator",
+          "x": 280,
+          "y": 1380,
+          "facing": "right",
+          "pose": "pointing_right",
+          "expression": "talking"
+        },
+        {
+          "id": "pemerintah",
+          "x": 790,
+          "y": 1380,
+          "facing": "left",
+          "pose": "thinking",
+          "expression": "neutral"
+        }
+      ],
+      "visual": {
+        "preset": "nodes",
+        "data": {
+          "nodes": [
+            {
+              "id": "pemerintah",
+              "label": "Pemerintah",
+              "sublabel": "Komdigi \u00b7 OJK \u00b7 Polisi",
+              "highlight": true
+            },
+            {
+              "id": "menteri",
+              "label": "Menteri Turun Gunung",
+              "sublabel": "Kebijakan keras anti-judol"
+            },
+            {
+              "id": "komdigi",
+              "label": "Komdigi 24 Jam",
+              "sublabel": "Pemblokiran konten masif"
+            },
+            {
+              "id": "ojk",
+              "label": "OJK Blokir Rekening",
+              "sublabel": "Pembekuan aset judol"
+            },
+            {
+              "id": "polisi",
+              "label": "Polisi Tangkap Bandar",
+              "sublabel": "Penegakan hukum langsung"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

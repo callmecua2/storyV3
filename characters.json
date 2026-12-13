@@ -1,0 +1,44 @@
+{
+  "narrator": {
+    "stroke_color": [
+      248,
+      250,
+      252
+    ],
+    "head_fill": [
+      30,
+      41,
+      59
+    ],
+    "scale": 1.35,
+    "stroke_width": 13.0
+  },
+  "pemerintah": {
+    "stroke_color": [
+      245,
+      158,
+      11
+    ],
+    "head_fill": [
+      30,
+      41,
+      59
+    ],
+    "scale": 1.3,
+    "stroke_width": 13.0
+  },
+  "bandar": {
+    "stroke_color": [
+      239,
+      68,
+      68
+    ],
+    "head_fill": [
+      30,
+      41,
+      59
+    ],
+    "scale": 1.3,
+    "stroke_width": 13.0
+  }
+}
